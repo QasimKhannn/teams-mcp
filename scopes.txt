@@ -1,0 +1,7 @@
+Chat.Read
+ChatMember.Read
+User.ReadBasic.All
+ChannelMessage.Read.All
+offline_access
+openid
+profile
